@@ -1,6 +1,6 @@
 # NutsFinder
 
-A No-Limit Texas Hold'em poker AI, built from scratch in Python to learn probability, statistics and game theory.
+A No-Limit Texas Hold'em poker AI, built in Python to learn probability, statistics and game theory.
 
 In poker, "the nuts" is the best possible hand. The bots here will not always have it. The project is about how a program should decide what to do when it doesn't know what the opponent holds, and about proving, with statistics, which decisions are better.
 
