@@ -4,7 +4,7 @@ A No-Limit Texas Hold'em poker AI, built from scratch in Python to learn probabi
 
 In poker, "the nuts" is the best possible hand. The bots here will not always have it. The project is about how a program should decide what to do when it doesn't know what the opponent holds, and about proving, with statistics, which decisions are better.
 
-**The rule:** a bot only counts as better if it beats the previous one with statistical significance. Every result comes with a 95% confidence interval, and every official test is written down (pre-registered) before it is run, on a fresh random seed.
+**The rule:** a bot only counts as better if it beats the previous one with statistical significance. Every result comes with a 95% confidence interval, and every official test is run once, on a fresh random seed fixed in advance. From phase 5 on, each test's plan is also written down and committed (pre-registered) before it is run.
 
 ## The bots
 
@@ -22,6 +22,8 @@ From simplest to smartest:
 10. **Multiplayer versions** of bots 6 to 9, for tables of 3 to 8 players.
 
 ## Results
+
+![Each bot beats the one before it](results/tier_ladder.png)
 
 All numbers are big blinds won per 100 hands (bb/100), with 95% confidence intervals. Full write-ups, including the pre-registrations, are in [`results/`](results/).
 
